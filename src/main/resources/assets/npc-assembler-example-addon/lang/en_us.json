@@ -1,5 +1,5 @@
 {
   "npc-assembler-example-addon.npc_block.heal": "Heal",
-  "npc-assembler-example-addon.npc_category.my_category": "Example",
+  "npc-assembler-example-addon.npc_category.example": "Example",
   "npc-assembler-example-addon.editor.heal_amount": "Heal amount"
 }
