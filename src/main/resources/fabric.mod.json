@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "npc-assembler-example-addon",
+	"version": "${version}",
+	"name": "NPC Assembler Example Addon",
+	"description": "Example addon for NPC Assembler mod",
+	"authors": [
+		{
+			"name": "to0pa",
+			"contact": {
+				"homepage": "https://to0pa.net/"
+			}
+		},
+		{
+			"name": "macuguita",
+			"contact": {
+				"homepage": "https://macuguita.com"
+			}
+		}
+	],
+	"license": "BSD-3-Clause",
+	"icon": "assets/npc-assembler-example-addon/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.macuguita.NPCAssemblerExampleAddon"
+		],
+		"client": [
+			"com.macuguita.client.NPCAssemblerExampleAddonClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"npc_assembler": "*"
+	}
+}
