@@ -1,11 +1,11 @@
 package com.macuguita;
 
 import net.to0pa.npc_assembler.api.BlockContext;
+import net.to0pa.npc_assembler.api.BlockKind;
 import net.to0pa.npc_assembler.api.BlockResult;
-import net.to0pa.npc_assembler.backport.valueio.ValueInput;
-import net.to0pa.npc_assembler.backport.valueio.ValueOutput;
-import net.to0pa.npc_assembler.program.BlockKind;
-import net.to0pa.npc_assembler.program.Program;
+import net.to0pa.npc_assembler.api.Program;
+import net.to0pa.npc_assembler.impl.backport.valueio.ValueInput;
+import net.to0pa.npc_assembler.impl.backport.valueio.ValueOutput;
 
 public class HealingProgram extends Program {
 

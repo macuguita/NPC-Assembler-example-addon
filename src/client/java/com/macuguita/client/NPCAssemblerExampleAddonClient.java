@@ -3,10 +3,10 @@ package com.macuguita.client;
 import com.macuguita.HealingProgram;
 import com.macuguita.MyModBlockKinds;
 import net.fabricmc.api.ClientModInitializer;
-import net.to0pa.npc_assembler.client.editor.BlockEditor;
-import net.to0pa.npc_assembler.client.editor.BlockEditors;
-import net.to0pa.npc_assembler.client.editor.BlockPanel;
-import net.to0pa.npc_assembler.program.NpcProgram;
+import net.to0pa.npc_assembler.client.api.BlockEditor;
+import net.to0pa.npc_assembler.client.api.BlockEditors;
+import net.to0pa.npc_assembler.client.api.BlockPanel;
+import net.to0pa.npc_assembler.api.NpcProgram;
 
 public class NPCAssemblerExampleAddonClient implements ClientModInitializer {
 	@Override

@@ -1,8 +1,8 @@
 package com.macuguita;
 
 import net.minecraft.core.Registry;
-import net.to0pa.npc_assembler.program.BlockKind;
-import net.to0pa.npc_assembler.registry.NpcAssemblerRegistries;
+import net.to0pa.npc_assembler.api.BlockKind;
+import net.to0pa.npc_assembler.api.NpcAssemblerRegistries;
 
 public class MyModBlockKinds {
 
